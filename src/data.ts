@@ -1,6 +1,6 @@
 export type Spec = { labelEn: string; labelAr: string; valueEn: string; valueAr: string }
 export type Product = {
-  id: string; category: string; icon: string; color: string; price: number; oldPrice?: number
+  id: string; category: string; icon: string; color: string; image: string; price: number; oldPrice?: number
   nameEn: string; nameAr: string; descEn: string; descAr: string
   rating: number; reviews: number; stock: number; badge?: string
   specs: Spec[]; extra?: Record<string, string>
@@ -15,6 +15,7 @@ export const PRODUCTS: Product[] = [
     "category": "ceramics",
     "icon": "Flower",
     "color": "#8A5A44",
+    "image": "https://images.pexels.com/photos/29286721/pexels-photo-29286721/free-photo-of-handcrafted-ceramic-vases-on-display.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 649.37,
     "nameEn": "Hand thrown vase",
     "nameAr": "مزهرية يدوية",
@@ -59,6 +60,7 @@ export const PRODUCTS: Product[] = [
     "category": "textiles",
     "icon": "Scissors",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/1239298/pexels-photo-1239298.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 899.13,
     "nameEn": "Indigo woven throw",
     "nameAr": "بطانية منسوجة نيلي",
@@ -102,6 +104,7 @@ export const PRODUCTS: Product[] = [
     "category": "candles",
     "icon": "FlowerLotus",
     "color": "#B07A2A",
+    "image": "https://images.pexels.com/photos/7649762/pexels-photo-7649762.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 349.71,
     "nameEn": "Orange blossom candle",
     "nameAr": "شمعة زهر البرتقال",
@@ -146,6 +149,7 @@ export const PRODUCTS: Product[] = [
     "category": "wood",
     "icon": "Tree",
     "color": "#5F7A54",
+    "image": "https://images.pexels.com/photos/12277129/pexels-photo-12277129.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 749.29,
     "nameEn": "Olive wood board",
     "nameAr": "لوح خشب زيتون",
@@ -189,6 +193,7 @@ export const PRODUCTS: Product[] = [
     "category": "ceramics",
     "icon": "Coffee",
     "color": "#8A5A44",
+    "image": "https://images.pexels.com/photos/29286722/pexels-photo-29286722/free-photo-of-rustic-pottery-cups-and-bowls-on-wooden-shelves.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 299.63,
     "nameEn": "Speckled clay mug",
     "nameAr": "كوب طيني منقّط",
@@ -233,6 +238,7 @@ export const PRODUCTS: Product[] = [
     "category": "paper",
     "icon": "Book",
     "color": "#6B5B3E",
+    "image": "https://images.pexels.com/photos/6893327/pexels-photo-6893327.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 449.91,
     "nameEn": "Handbound journal",
     "nameAr": "دفتر مجلّد يدويًا",
@@ -276,6 +282,7 @@ export const PRODUCTS: Product[] = [
     "category": "jewelry",
     "icon": "Sparkle",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/31203667/pexels-photo-31203667/free-photo-of-handcrafted-rustic-ceramic-pottery-collection.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1199.47,
     "nameEn": "Hammered brass ring",
     "nameAr": "خاتم نحاسي مطروق",
@@ -320,6 +327,7 @@ export const PRODUCTS: Product[] = [
     "category": "candles",
     "icon": "Gift",
     "color": "#B07A2A",
+    "image": "https://images.pexels.com/photos/6621470/pexels-photo-6621470.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 549.19,
     "nameEn": "Herb soap set",
     "nameAr": "طقم صابون أعشاب",
@@ -364,6 +372,7 @@ export const PRODUCTS: Product[] = [
     "category": "textiles",
     "icon": "Heart",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/6580416/pexels-photo-6580416.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 799.83,
     "nameEn": "Embroidered pillow",
     "nameAr": "وسادة مطرزة",
@@ -407,6 +416,7 @@ export const PRODUCTS: Product[] = [
     "category": "ceramics",
     "icon": "Flower",
     "color": "#8A5A44",
+    "image": "https://images.pexels.com/photos/28867382/pexels-photo-28867382/free-photo-of-handcrafted-ceramic-vases-with-floral-designs.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 399.57,
     "nameEn": "Small bud vase",
     "nameAr": "مزهرية صغيرة",
@@ -450,6 +460,7 @@ export const PRODUCTS: Product[] = [
     "category": "wood",
     "icon": "Bag",
     "color": "#5F7A54",
+    "image": "https://images.pexels.com/photos/6611418/pexels-photo-6611418.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1399.23,
     "nameEn": "Walnut serving tray",
     "nameAr": "صينية تقديم جوز",
@@ -494,6 +505,7 @@ export const PRODUCTS: Product[] = [
     "category": "paper",
     "icon": "Image",
     "color": "#6B5B3E",
+    "image": "https://images.pexels.com/photos/9304500/pexels-photo-9304500.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 349.11,
     "nameEn": "Pressed flower frame",
     "nameAr": "إطار زهور مجففة",
